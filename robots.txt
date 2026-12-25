@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blissysilk.onrender.com/sitemap.xml
